@@ -1,0 +1,197 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* NAVBAR ------------------------------------------------ */
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  position: fixed;
+  width: 100%;
+  top: 0;
+  background: #e5e7eb;
+  z-index: 999;
+}
+nav img {
+  height: 45px;
+}
+nav button {
+  padding: 10px 22px;
+  border-radius: 25px;
+  background: black;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+/* HERO SECTION ------------------------------------------ */
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  padding-top: 120px;
+  padding-bottom: 50px;
+  background: #e5e7eb;
+  justify-content: center;
+  align-items: center;
+}
+
+.form {
+  max-width: 500px;
+  width: 90%;
+  text-align: left;
+}
+.form h1 {
+  font-size: 42px;
+}
+.form p {
+  font-size: 18px;
+  margin-top: 15px;
+  color: #555;
+}
+.form input {
+  width: 90%;
+  height: 50px;
+  border-radius: 30px;
+  border: none;
+  padding: 0 15px;
+  margin-top: 20px;
+}
+.form button {
+  width: 90%;
+  height: 50px;
+  border-radius: 30px;
+  margin-top: 15px;
+  background: black;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.img img {
+  width: 90%;
+  max-width: 450px;
+}
+
+/* CARDS SECTION ----------------------------------------- */
+.container-2 {
+  background: black;
+  color: white;
+  padding: 70px 20px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 30px;
+  justify-items: center;
+}
+
+.card {
+  width: 100%;
+  max-width: 340px;
+  background: #141a1a;
+  border-radius: 15px;
+  overflow: hidden;
+  padding-bottom: 20px;
+}
+
+.card-image img {
+  width: 100%;
+  height: 170px;
+  object-fit: cover;
+}
+
+/* SECTION 3 --------------------------------------------- */
+.container-3 {
+  background: #e5e7eb;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.container-3 input {
+  width: 80%;
+  max-width: 350px;
+  height: 50px;
+  border-radius: 30px;
+  border: none;
+  padding: 0 15px;
+}
+
+.container-3 button {
+  height: 50px;
+  padding: 0 25px;
+  border-radius: 30px;
+  margin-left: 10px;
+  border: none;
+  background: black;
+  color: white;
+  cursor: pointer;
+}
+
+/* SECTION 4 --------------------------------------------- */
+.container-4 {
+  padding: 70px 20px;
+  text-align: center;
+}
+
+.container-4 .me {
+  background: #e5e7eb;
+  padding: 30px;
+  margin: 15px auto;
+  border-radius: 15px;
+  max-width: 350px;
+}
+
+.container-4 img {
+  margin-top: 25px;
+  width: 40px;
+  height: 40px;
+}
+
+.container-4 p {
+  margin-bottom: 40px;
+  color: #444;
+}
+
+/* FAQ SECTION ------------------------------------------- */
+.container-5 {
+  background: black;
+  padding: 60px 20px;
+  color: white;
+}
+
+.container-5 p {
+  border-bottom: 1px solid #444;
+  padding: 20px 0;
+  font-size: 22px;
+  font-weight: 600;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.container-5 img {
+  width: 35px;
+  height: 35px;
+  background: white;
+  border-radius: 50%;
+}
+
+/* MOBILE FIX -------------------------------------------- */
+@media (max-width: 600px) {
+  .form h1 {
+    font-size: 32px;
+  }
+  nav img {
+    height: 35px;
+  }
+  nav button {
+    padding: 8px 18px;
+    font-size: 14px;
+  }
+  .container-3 button {
+    margin-top: 15px;
+    width: 80%;
+  }
+}
